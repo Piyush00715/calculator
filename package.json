@@ -1,0 +1,15 @@
+{
+  "name": "modern-calculator",
+  "version": "1.0.0",
+  "description": "A sleek, dark-mode calculator built with HTML, CSS, and Vanilla JS.",
+  "main": "script.js",
+  "scripts": {
+    "dev": "serve .",
+    "start": "serve ."
+  },
+  "devDependencies": {
+    "serve": "^14.2.4"
+  },
+  "author": "",
+  "license": "ISC"
+}
